@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Below Water - User Profile</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(to right, #003366, #00b3b3); 
+            text-align: center; 
+            margin: 0; 
+            padding: 0; 
+            color: white;
+            
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 20px auto; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
+            text-align: left; 
+            animation: fadeIn 0.8s ease-in-out; 
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .profile-header { 
+            text-align: center; 
+            margin-bottom: 20px; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+        }
+        .profile-pic-container {
+            position: relative;
+            display: inline-block;
+        }
+        .profile-pic {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid #0077b6;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            object-fit: cover;
+            background: white; /* White circle when empty */
+        }
+        .file-input {
+            display: none;
+        }
+        .section { margin-bottom: 20px; }
+        h3 { color: #0077b6; border-bottom: 2px solid #0077b6; padding-bottom: 5px; }
+        ul { list-style-type: none; padding: 0; }
+        li { 
+            padding: 8px; 
+            background: #00b4d8; 
+            color: white; 
+            margin: 5px 0; 
+            border-radius: 5px; 
+            text-align: center; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+        }
+        .editable { 
+            background: transparent; 
+            border: none; 
+            color: white; 
+            font-size: 16px; 
+            text-align: center; 
+            width: 50%;
+        }
+        .editable:focus { 
+            outline: none; 
+            background: rgba(255, 255, 255, 0.2); 
+        }
+        .progress-bar { 
+            width: 50%; 
+        }
+        .navbar{
+    background-color: #f6f7f4;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: fixed; /* Makes the navbar fixed */
+    top: 10px; /* Positions the navbar at the top of the page */
+    left: 10px; /* Ensures it aligns to the left edge */
+    width: 98%; /* Ensures the navbar spans the entire width */
+    z-index: 900; /
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li{
+    margin: 0;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 10px 15px;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.nav-links a:hover{
+    background-color: #5aacf8;
+    border-radius: 5px;
+}
+
+.navbar img{
+    width: 65px;
+    height: 60px;
+    border-radius: 50%;
+} 
+ 
+        
+        footer { 
+            text-align: center; 
+            padding: 5px; 
+            background: rgba(0, 119, 182, 0.9); 
+            color: white; 
+            font-size: 14px; 
+            border-radius: 10px; 
+        }
+        .contact-form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            padding: 10px;
+            font-size: 14px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 100%;
+        }
+        .contact-form label {
+            font-weight: bold;
+            color: #0077b6;
+        }
+        .contact-form button {
+            background: linear-gradient(to right, #0077b6, #0032d8);
+            color: white;
+            padding: 12px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        .contact-form button:hover {
+            background: linear-gradient(to right, #114cba, #0077b6);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+     
+    <!--Nevigation bar-->
+        <div class="navbar">
+            <img  src="/images/logo01.jpg" alt="logo">
+            <ul class="nav-links">
+            <a href=" /Homepage.html">Home</a>
+            <a href=" /volunteer.html">Volunteer</a>
+            <a href=" /Table.html">Data Table</a>
+            <a href=" /user profile .html">User Profile</a>
+            <a href="/feedback.html">Feedback</a>
+            <a href=" /SVG.html">Sitemap</a>
+            <a href="/team.html">Team</a>
+            </ul>
+        </div>
+    <div class="container">
+        <div class="profile-header">
+            <div class="profile-pic-container">
+                <img id="profile-pic" class="profile-pic" src="images/" alt="Profile Picture" aria-label="Profile Picture">
+                <input type="file" id="file-input" class="file-input" accept="image/*" aria-label="Upload profile picture">
+            </div>
+            <h2><input type="text" placeholder="Enter your name" required></h2>
+            <p>"<input type="text" placeholder="Enter a quote" required>"</p>
+        </div>
+        <div class="section">
+            <h3>Skills</h3>
+            <ul>
+                <li>
+                    <input type="text" class="editable" value="Time Management" required>
+                    <input type="number" class="editable progress-value" value="80" min="0" max="100" required>% 
+                    <progress class="progress-bar" value="80" max="100"></progress>
+                </li>
+                <li>
+                    <input type="text" class="editable" value="Problem Solving" required>
+                    <input type="number" class="editable progress-value" value="90" min="0" max="100" required>% 
+                    <progress class="progress-bar" value="90" max="100"></progress>
+                </li>
+            </ul>
+        </div>
+        <div class="section">
+            <h3>Contact Me</h3>
+            <form class="contact-form" onsubmit="return validateForm()">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" placeholder="Write your message here..." rows="4" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <p>© 2025 Life Below Water | <a href="/pageEditor_student4.html" style="color: white;">Page Editor</a></p>
+    </footer>
+
+    <script>
+        document.getElementById('profile-pic').addEventListener('click', () => {
+            document.getElementById('file-input').click();
+        });
+
+        document.getElementById('file-input').addEventListener('change', function() {
+            const file = this.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    document.getElementById('profile-pic').src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        function validateForm() {
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const message = document.getElementById("message").value;
+            
+            if (!name || !email || !message) {
+                alert("Please fill out all fields.");
+                return false;
+            }
+            return true;
+        }
+
+        // Update the progress bar when the user inputs percentage
+        const progressValues = document.querySelectorAll('.progress-value');
+        progressValues.forEach((input) => {
+            input.addEventListener('input', function() {
+                const progressBar = this.parentElement.querySelector('.progress-bar');
+                const value = this.value;
+                progressBar.value = value;
+            });
+        });
+    </script>
+</body>
+</html>

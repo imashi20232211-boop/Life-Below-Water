@@ -1,0 +1,294 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+main {
+    flex: 3;
+}
+aside {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+}
+.navbar{
+    background-color: #f6f7f4;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: fixed; /* Makes the navbar fixed */
+    top: 10px; /* Positions the navbar at the top of the page */
+    left: 10px; /* Ensures it aligns to the left edge */
+    width: 98%; /* Ensures the navbar spans the entire width */
+    z-index: 900; /
+    
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li{
+    margin: 0;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 10px 15px;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.nav-links a:hover{
+    background-color: #5aacf8;
+    border-radius: 5px;
+}
+
+.navbar img{
+    width: 65px;
+    height: 60px;
+    border-radius: 50%;
+    position: relative;
+    left: 0px;
+} 
+section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    background-color: #fafafa;
+}
+header, footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+.ref li{
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+aside a{
+    text-decoration : none;
+}
+
+aside li{
+    padding-bottom: 4px;
+}
+
+.stud {
+    text-align: center;
+    line-height: 0;
+    background-color: #cbccc2ef;
+    color: white;
+    margin-top: 8px;
+}
+
+.top {
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+}
+        
+.top a {
+    padding: 10px 20px; /* Adds padding for button-like feel */
+    background-color: #007bff; /* Button color */
+    color: white; /* Text color */
+    text-decoration: none; /* Removes underline */
+    border-radius: 20px; /* Rounds the corners */
+    font-size: 12px; /* Adjust font size */
+    font-weight: bold; /* Make the text stand out */
+}
+
+.top a:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
+
+img{
+    width: 90%;
+}
+.footer{
+    background: #5da6f4;
+    padding-top: 50px;
+}
+.container-footer{
+    width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+.footer{
+    width: 33.3%;
+}
+h3{
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.footer-content p{
+    width: 190px;
+    margin: auto;
+    padding: 7px;
+}
+.footer-content ul{
+    text-align: center;
+}
+.list{
+    padding: 0;
+}
+.list li{
+    width: auto;
+    text-align: center;
+    list-style-type: none;
+    padding: 7px;
+    position: relative;
+}
+.list li::before{
+    content: '';
+    position: absolute;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    top:100%;
+    width: 0;
+    height: 2px;
+    background: #010615;
+    transition-duration: .5s;
+}
+.list li:hover::before{
+    width: 70px;
+}
+.social-icons{
+    text-align: center;
+    padding: 0;
+}
+.social-icons li{
+    display: inline;
+    text-align: center;
+    padding: 5px;
+}
+.social-icons i{
+    color: #ffffff;
+    font-size: 25px;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: #a9c6e5;
+}
+.social-icons i:hover{
+    color: #a9c6e5;
+}
+.bottom-bar{
+    background-color: #5da6f4;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 50px;
+}
+/* Footer */
+footer {
+    margin-top: 50px;
+    background-color: #092958;
+    color: white;
+    padding: 20px;
+}
+
+.rights {
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 90px;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+.logo span {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.social-media {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-media a {
+    width: 20px;
+    border-radius: 5px;
+}
+
+/* Align the links horizontally while keeping inner links vertical */
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.links,
+.links02,
+.links03,
+.links04 {
+    display: flex;
+    flex-direction: column; /* Ensures links inside stay vertical */
+    text-align: left;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.links h3,
+.links02 h3,
+.links03 h2,
+.links04 h2 {
+    margin-bottom: 10px;
+}
+
+.links a,
+.links02 a,
+.links03 a,
+.links04 a {
+    color: white;
+    text-decoration: none;
+}
+
+.links a:hover,
+.links02 a:hover,
+.links03 a:hover,
+.links04 a:hover {
+    text-decoration: underline;
+}

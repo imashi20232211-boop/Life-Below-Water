@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Page</title>
+    <link rel="stylesheet" href="volunteer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+    <!--Nevigation bar-->
+    <div class="navbar">
+        <img  src="/images/logo01.jpg" alt="logo">
+        <ul class="nav-links">
+        <a href="/Homepage.html">Home</a>
+        <a href="/volunteer.html">Volunteer</a>
+        <a href="/Table.html">Data Table</a>
+        <a href="/user profile .html">User Profile</a>
+        <a href="/feedback.html">Feedback</a>
+        <a href="/SVG.html">Sitemap</a>
+        <a href="/team.html">Team</a>
+        </ul>
+    </div>
+    <div class="hero">
+        <div class="content">
+            <h1>Be Change:Volunteer to Save Marine life</h1>
+            <p>Make a difference by volunteering to protect marine life and preserve our oceans for future generations.</p>
+            <a href="" class="btn">Get Started </a>
+        </div>    
+    </div>
+
+    <div class="bluebox">
+        <div class="content2">
+            <div class="first"> 
+                <h1>Become a Volunteer</h1>
+                <p>Make a difference in ocean conservation! Whether it's cleaning beaches, protecting sea turtles, or restoring coral reefs, your efforts help save marine life. Join us today and be the change our oceans need!</p>
+            </div>
+            <div class="second">
+                <h1>Discover Marine Diversity</h1>
+                <p>The ocean is home to incredible marine life, from vibrant coral reefs to deep-sea creatures. Exploring and protecting this diversity is key to a healthy planet. Dive in and uncover the wonders beneath the waves!</p>
+            </div>
+            <div class="third">
+                <h1>Make an Impact</h1>
+                <p>Protecting our oceans is vital for marine life and our planet’s future. By supporting conservation efforts, reducing pollution, and restoring marine habitats, you can help preserve underwater ecosystems for generations to come. Every action counts—be the change our oceans need!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="volunteer">
+        <div class="topic">
+            <p>Unlock Your Potential</p> 
+            <h1>Volunteer to Protect Marine Biodiversity in Sri Lanka!</h1> 
+        </div>
+    </div>
+
+    <select name="most_recent_box" id="count">
+        <option value="Most Popular" selected>Most Popular</option>
+        <option value="Least Popular">Least Popular</option>
+        <option value="Old Popular">Old</option>
+    </select>
+    
+    <div class="volunteer-cards"> 
+        <div class="container"> 
+            <div class="cards">
+                <!--card 1-->
+                <div class="single-card">
+                    <div class="img-area">
+                        <img src="/images/card11.jpeg" alt="">
+                        
+                    </div>
+                    <div class="info">
+                        <h3>Beach Cleanup Crew</h3>
+                        <p>Plastic pollution is one of the biggest threats to marine life. By removing waste from beaches, you prevent it from entering the ocean and harming sea creatures.</p>
+                    </div>
+                    <a href="" class="popup-btn">View Details</a>
+                </div>
+                <!--card2-->
+                <div class="single-card">
+                    <div class="img-area">
+                        <img src="/images/card2.jpg" alt="">
+                    </div>
+                    <div class="info">
+                        <h3>Coral Reef Restoration</h3>
+                        <p>Coral reefs support marine life but are threatened by pollution and climate change. This program helps restore reefs by replanting corals and monitoring their growth. </p>  
+                    </div>
+                    <a href="" class="popup-btn">View Details</a>
+                </div>
+                <!--card 3-->
+                <div class="single-card">
+                    <div class="img-area">
+                        <img src="/images/card3.jpg" alt="">
+                        
+                    </div>
+                    <div class="info">
+                        <h3>Sea Turtle Protection</h3>
+                        <p>Sea turtles are endangered due to habitat destruction, poaching, and pollution. This program helps protect nesting turtles, care for injured ones, and release hatchlings into the ocean.</p>
+                    </div>
+                    <a href="" class="popup-btn">View Details</a>
+                </div>
+                <!--card 4-->
+                <div class="single-card">
+                    <div class="img-area">
+                        <img src="/images/card44.jpg" alt="">
+                        
+                    </div>
+                    <div class="info">
+                        <h3>Underwater Citizen Scientist</h3>
+                        <p>Data collection is essential for protecting marine species. As a volunteer, you’ll help gather scientific information that contributes to ocean conservation efforts worldwide.</p>
+                    </div>
+                    <a href="" class="popup-btn">View Details</a>
+                </div>
+                <!--card 5-->
+                <div class="single-card">
+                    <div class="img-area">
+                        <img src="/images/card5.jpg" alt="">
+                        
+                    </div>
+                    <div class="info">
+                        <h3>Sustainable Fishing Advocate</h3>
+                        <p>Overfishing threatens fish populations and marine biodiversity. By promoting sustainable fishing practices, we ensure food security for future generations.</p>
+                    </div>
+
+                    <a href="" class="popup-btn">View Details</a>
+                </div>
+                <!--card 6-->
+                <div class="single-card">
+                    <div class="img-area">
+                        <img src="images/card1.jpg" alt="">
+                        
+                    </div>
+                    <div class="info">
+                        <h3>Marine Wildlife Rescuer</h3>
+                        <p>Marine animals often suffer from pollution, injuries, and habitat destruction. As a volunteer, you’ll help rescue, rehabilitate, and release marine wildlife back into their natural habitat.</p>
+                    </div>
+                    <a href="" class="popup-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+    <!--card1 popup--> 
+    <div class="popup-view">
+        <a><i class="fas fa-times close-btn"></i></a>
+        <div class="pop-image">
+            <img src="/images/card11.jpeg" alt="">
+        </div>
+        <div class="info-pop">
+            <h2>Beach Cleanup Crew</h2>
+            <p>Plastic pollution endangers marine life, disrupting ecosystems. Join us in removing waste and protecting our oceans.</p>
+                                
+            <h3>Responsibilities</h3>
+            <ul>
+                <li>Collect and dispose of plastic, glass, and metal waste</li>
+                <li>Separate recyclable materials</li>
+                <li>Educate visitors on waste management</li>
+                <li>Report hazardous waste (e.g., oil spills)</li>
+            </ul>
+            <h3>Requirements</h3>
+            <ul>
+                <li>No experience needed</li>
+                <li>Suitable for ages 12+ (under 16 with adultsupervision)</li>
+                <li>Comfortable walking along the shore</li>
+            </ul>
+            <h3>Location & Schedule</h3>
+            <ul>
+                <li>Mount Lavinia Beach, Sri Lanka </li>
+                <li>Every Saturday, 8 AM to 11 AM </li>
+            </ul>      
+            <h3>Benefits</h3>
+            <ul>
+                <li>Help reduce ocean pollution</li>
+                <li>Receive a Certificate of Participation</li>
+                <li>Meet like-minded environmentalists</li>
+            </ul>
+            <a href="#" class="sign-up-btn">Sign-up Now</a>                
+        </div>
+    </div> 
+    <!--card2 popup-->            
+    <div class="popup-view">
+        <a><i class="fas fa-times close-btn"></i></a>
+        <div class="pop-image">
+            <img src="/images/card2.jpg" alt="">
+        </div>
+        <div class="info-pop">
+            <h2>Coral Reef Restoration</h2>
+            <p>Coral reefs are essential ecosystems that support marine biodiversity. Unfortunately, pollution and climate change are destroying them.  </p>
+                
+            <h3>Responsibilities</h3>
+            <ul>
+                <li>Help plant coral fragments in the ocean</li>
+                <li>Monitor and record coral health</li>
+                <li>Assist in maintaining artificial reef structures</li>
+                <li>Learn about marine ecology and conservation</li>
+            </ul>
+            <h3>Requirements</h3>
+            <ul>
+                <li>Open to certified scuba divers and snorkelers</li>
+                <li>Strong swimming skills required</li>
+                <li>Passion for marine conservation</li>
+            </ul>
+            <h3>Location & Schedule</h3>
+            <ul>
+                <li>Location: Hikkaduwa Marine Park, Sri Lanka</li>
+                <li>Date: Flexible – Choose your available dates</li>
+            </ul>
+            
+                
+            <h3>Benefits</h3>
+            <ul>
+                <li>Gain hands-on experience in marine conservation</li>
+                <li>Learn from marine biologists</li>
+                <li>Help restore coral reefs for future generations</li>
+            </ul>
+            <a href="#" class="sign-up-btn">Sign-up Now</a>
+        </div>
+        
+    </div>
+    <!--card3 popup--> 
+    <div class="popup-view">
+        <a><i class="fas fa-times close-btn"></i></a>
+        <div class="pop-image">
+            <img src="images/card3.jpg" alt="">
+        </div>
+        <div class="info-pop">
+            <h2>Sea Turtle Protection </h2>
+            <p>Sea turtles are endangered due to habitat destruction, poaching, and pollution. This program helps protect nesting turtles, care for injured ones, and release hatchlings into the ocean.</p>
+                
+            <h3>Responsibilities</h3>
+            <ul>
+                <li>Monitor and protect turtle nesting sites</li>
+                <li>Assist in releasing hatchlings safely</li>
+                <li>Educate visitors about sea turtle conservation</li>
+                <li>Clean beaches to remove plastic hazards</li>
+            </ul>
+            <h3>Requirements</h3>
+            <ul>
+                <li>Open to all ages (kids must be accompanied by an adult)</li>
+                <li>Night shifts required during nesting season</li>
+                <li>Ability to work in sandy or coastal areas</li>
+            </ul>
+            <h3>Location & Schedule</h3>
+            <ul>
+                <li>Location: Kosgoda Turtle Hatchery, Sri Lanka</li>
+                <li>Date: Available during nesting season (November – April)</li>
+            </ul>
+            
+                
+            <h3>Benefits</h3>
+            <ul>
+                <li>Help protect an endangered species</li>
+                <li>Get up close with sea turtles</li>
+                <li>Receive a volunteer certificate</li>
+            </ul>
+            <a href="#" class="sign-up-btn">Sign-up Now</a>
+        </div>
+        
+    </div>
+    <!--card 4 popup-->
+    <div class="popup-view">
+        <a><i class="fas fa-times close-btn"></i></a>
+        <div class="pop-image">
+            <img src="images/card44.jpg" alt="">
+        </div>
+        <div class="info-pop">
+            <h2>Underwater Citizen Scientist </h2>
+            <p>Data collection is essential for protecting marine species. As a volunteer, you’ll help gather scientific information that contributes to ocean conservation efforts worldwide.</p>
+                
+            <h3>Responsibilities</h3>
+            <ul>
+                <li>Identify and record marine species</li>
+                <li>Take underwater photographs for research</li>
+                <li>Submit data to marine research organizations</li>
+            </ul>
+            <h3>Requirements</h3>
+            <ul>
+                <li>Certified scuba divers or experienced snorkelers preferred</li>
+                <li>Comfortable using underwater cameras</li>
+                <li>Passion for marine research and conservation</li>
+            </ul>
+            <h3>Location & Schedule</h3>
+            <ul>
+                <li>Location: Trincomalee & Unawatuna Dive Sites </li>
+                <li>Date: Flexible – Join anytime!</li>
+            </ul>
+            
+                
+            <h3>Benefits</h3>
+            <ul>
+                <li>Contribute to real scientific research</li>
+                <li>Work alongside marine biologists</li>
+                <li>Learn about the ocean ecosystem</li>
+            </ul>
+            <a href="#" class="sign-up-btn">Sign-up Now</a>
+        </div>
+        
+    </div>
+    <!--card 5 popup-->
+    <div class="popup-view">
+        <a><i class="fas fa-times close-btn"></i></a>
+        <div class="pop-image">
+            <img src="/images/card5.jpg" alt="">
+        </div>
+        <div class="info-pop">
+            <h2>Sustainable Fishing Advocate </h2>
+            <p>Overfishing threatens fish populations and marine biodiversity. By promoting sustainable fishing practices, we ensure food security for future generations.</p>
+                
+            <h3>Responsibilities</h3>
+            <ul>
+                <li>Educate fishing communities on sustainable techniques</li>
+                <li>Assist in promoting eco-friendly fishing gear</li>
+                <li>Help conduct awareness programs for schools and markets</li>
+                <li>Advocate for marine protection policies</li>
+            </ul>
+            <h3>Requirements</h3>
+            <ul>
+                <li>Interest in ocean conservation</li>
+                <li>Strong communication skills</li>
+                <li>Willing to work with fishing communities</li>
+            </ul>
+            <h3>Location & Schedule</h3>
+            <ul>
+                <li>Location: Local fishing villages & online campaigns</li>
+                <li>Date: Ongoing – Flexible hours
+                </li>
+            </ul>
+            
+                
+            <h3>Benefits</h3>
+            <ul>
+                <li>Help create a sustainable future for marine life</li>
+                <li>Engage in meaningful conservation efforts</li>
+                <li>Receive an official recognition certificate</li>
+            </ul>
+            <a href="#" class="sign-up-btn">Sign-up Now</a>
+        </div>
+        
+    </div>
+    <!--card 6 popup-->
+    <div class="popup-view">
+        <a><i class="fas fa-times close-btn"></i></a>
+        <div class="pop-image">
+            <img src="images/card1.jpg" alt="">
+        </div>
+        <div class="info-pop">
+            <h2> Marine Wildlife Rescuer </h2>
+            <p>Marine animals often suffer from pollution, injuries, and habitat destruction. As a volunteer, you’ll help rescue, rehabilitate, and release marine wildlife back into their natural habitat.</p>
+                
+            <h3>Responsibilities</h3>
+            <ul>
+                <li>Assist in rescuing injured or stranded marine animals</li>
+                <li>Help in rehabilitation efforts (feeding, medical care, cleaning enclosures)</li>
+                <li> Educate visitors about marine wildlife protection</li>
+                <li>Assist veterinarians and marine specialists</li>
+            </ul>
+            <h3>Requirements</h3>
+            <ul>
+                <li>Must be 18+ due to medical care involvement</li>
+                <li>Comfortable working around animals</li>
+                <li>Passion for animal welfare</li>
+            </ul>
+            <h3>Location & Schedule</h3>
+            <ul>
+                <li>Location: Marine Rescue Center, Galle</li>
+                <li>Date: Available year-round
+                </li>
+            </ul>
+            
+                
+            <h3>Benefits</h3>
+            <ul>
+                <li>Make a direct impact on marine animal welfare</li>
+                <li>Work alongside expert veterinarians</li>
+                <li>Receive a volunteer certificate & recommendation letter</li>
+            </ul>
+            <a href="#" class="sign-up-btn">Sign-up Now</a>
+        </div>
+        
+    </div>
+    <div class="join-box">
+        <div class="join-mission"> 
+            <h1>Dive In and Make Waves for <br>Marine Conservation</h1>
+            <p>At Protect Our Oceans, we believe that safeguarding marine biodiversity is crucial for the health of our planet. By joining our impactful and affordable marine conservation program, you’ll have the unique opportunity to work alongside marine biologists, local communities, and fellow eco-enthusiasts to protect endangered species, restore coral reefs, and promote sustainable fishing practices.Immerse yourself in the vibrant underwater world, gain hands-on experience in marine research, and contribute to preserving the ocean’s delicate ecosystems for future generations.</p>
+
+            <P>As a lifelong member of our global community, you’ll be part of a passionate network dedicated to making a tangible difference. During your journey, you’ll also have the chance to explore breathtaking coastal landscapes, witness majestic marine life, and participate in eco-tours that highlight the beauty and fragility of our oceans. Join us in creating a ripple effect of positive change and inspire others to take action in protecting the blue heart of our planet. Together, we can ensure a thriving future for marine diversity.</p>
+        </div>
+    </div>
+    <section class="testimonials">
+        <div class="container-review">
+            <div class="header">
+                <h2>What Our Volunteers Say!</h2>
+            </div>
+            <div class="review-box1">
+                <h2>9.6/10</h2>
+                <h1>exceptional</h1>
+                <p>120 reviews</p>
+                <a href="" class="see-all-btn">see all 120 reviews</a>
+            </div>
+            <div class="feedback">
+                <h2>Give Your feedback</h2>
+                <textarea placeholder="Write your feedback here..."></textarea>
+                <button> Submit</button>
+            </div>
+            <div class="testimonials-content">
+                <div class="swiper testi-slider js-testimonials-slider">
+                    <div class="swiper-wrapper">
+                        <!--review 1-->
+                        <div class="swiper-slide t-item">
+                            <div class="info-review">
+                            <img src="/images/rev1.jpg" alt="img1">
+                                <div class="text-box">
+                                    <h3 class="name"> steve Jayawardana </h3>
+                                </div>
+                            </div>
+                            <p>"Volunteering for coral reef restoration was eye-opening and rewarding. We cleaned reefs and transplanted coral fragments, learning about their vital role in marine ecosystems. The team was passionate, and it felt amazing to contribute to ocean conservation. I left with a deeper appreciation for our oceans and their delicate balance."</p>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                        </div>
+                        <!--review 2-->
+                        <div class="swiper-slide t-item">
+                            <div class="info-review">
+                                <img src="/images/rev2.jpg" alt="img1">
+                                <div class="text-box">
+                                    <h3 class="name"> sanjana Weerasinghe </h3>
+                                </div>
+                            </div>
+                            <p>"Joining a beach cleanup was both fun and impactful. We removed plastic and debris, preventing harm to marine life. It was shocking to see how much waste washes ashore, but rewarding to make a difference. This experience inspired me to reduce my plastic use and protect our oceans."</p>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                        </div>
+                        <!--review 3-->
+                        <div class="swiper-slide t-item">
+                            <div class="info-review">
+                                <img src="/images/rev3.jpg" alt="img1">
+                                <div class="text-box">
+                                    <h3 class="name"> Abhishek Amarathunga </h3>
+                                </div>
+                            </div>
+                            <p>"Volunteering at a marine wildlife rescue center was unforgettable. I helped care for injured sea turtles and seals, preparing them for release. Seeing these animals recover was heartwarming. It deepened my commitment to protecting marine life and their habitats."</p>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                        </div>
+                        <!--review 4-->
+                        <div class="swiper-slide t-item">
+                            <div class="info-review">
+                                <img src="/images/rev4.jpg" alt="img1">
+                                <div class="text-box">
+                                    <h3 class="name">Tharindi Shehara</h3>
+                                </div>
+                            </div>
+                            <p>"Participating in mangrove restoration was a unique experience. We planted saplings and learned how mangroves protect coastlines and support marine life. It was hard work but incredibly fulfilling. I’m proud to have contributed to such an important ecosystem."</p>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                        </div>
+                        <!--review 5-->
+                        <div class="swiper-slide t-item">
+                            <div class="info-review">
+                                <img src="/images/rev5.jpg" alt="img1">
+                                <div class="text-box">
+                                    <h3 class="name"> Kavini Maleesha </h3>
+                                </div>
+                            </div>
+                            <p>"Volunteering for a river cleanup was a hands-on way to protect aquatic life. We removed trash and debris, improving water quality for fish and other species. It was inspiring to see the immediate impact of our efforts. This experience reminded me how vital clean waterways are for both people and marine ecosystems."
+
+                            </p>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                        </div>
+                        <!--review 6-->
+                        <div class="swiper-slide t-item">
+                            <div class="info-review">
+                                <img src="/images/rev6.jpg" alt="img1">
+                                <div class="text-box">
+                                    <h3 class="name"> Thilan Sasanka </h3>
+                                </div>
+                            </div>
+                            <p>"Joining an ocean plastic awareness campaign was both educational and impactful. We organized workshops and cleanups to reduce plastic pollution. It was inspiring to see how small changes can make a big difference. This experience motivated me to live more sustainably and advocate for healthier oceans."
+
+                            </p>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination js-testimonials-pagination"></div>
+        </div>
+    </section>
+
+    <div class="signup-container">
+        <h2>Give Back to Nature - Join Our Volunteer Team!</h2>
+        <p>Join us in making a real impact! Sign up today and be part of a community dedicated to protecting marine life, preserving nature, and creating a better future for our planet.</p>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="age">Your Age:</label>
+            <input type="number" id="age" name="age" required>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="" disabled selected>Select your gender</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+            </select>
+    
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+    
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+    
+            <label for="program">Select Program:</label>
+            <select id="program" name="program" required>
+                <option value="" disabled selected>Select a program</option>
+                <option value="beach_cleanup">Beach Cleanup</option>
+                <option value="marine_conservation">Marine Conservation</option>
+                <option value="wildlife_protection">Wildlife Protection</option>
+            </select>
+    
+            <label for="date">Select a Date:</label>
+            <input type="date" id="date" name="date" required>
+    
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+    <!--footer-->
+    <footer>
+        <div class="footer-container">
+            <div class="logo">
+                <img src="/images/logo01.jpg" alt="ZERO HUNGER">
+                <span>Life Below Water</span>
+            </div>
+            <div class="social-media">
+                <span>Join the conversation:</span>
+                <a href="/images/flogo1.png"><i class="fas fa-facebook"></i> </a>
+                <a href="/images/flogo2.png"><i class="fas fa-twitter"></i> </a>
+                <a href="/images/flogo3.png"><i class="fas fa-instagram"></i>  </a>
+                <a href="/images/flogo4.jpg"><i class="fas fa-linkedin"></i> </a>
+            </div>
+        </div>
+        <hr>
+        <div class="all">
+        <div class="footer-links">
+            <div class="links">
+                <h3>Web site links</h3>
+                <a href="/Homepage.html">Home</a>
+                <a href="/volunteer.html">Volunteer</a>
+                <a href="/Table.html">Data table</a>
+                <a href="/user profile .html">User Profile</a>
+                <a href="/feedback.html">Feedback</a>
+                <a href="/SVG.html">Sitemap</a>
+                <a href="/team.html">Team</a>
+            </div>
+        <div class="links02">
+            <h3>Useful links</h3>
+            <a href="">Conditions</a>
+            <a href="">Privacy policy</a>
+            <a href="">Cookies</a>
+        </div>
+        <div class="links03">
+            <h2>Contents</h2>
+            <a href="/Content1.html">Content 01</a>
+            <a href="/content.html">Content 02</a>
+            <a href="/content_student4.html">Content 03</a>
+            <a href="/content_ST1.html">Content 04</a>
+        </div>
+        <div class="links04">
+            <h2>Student page</h2>
+            <a href="/pageEditor_ST1.html">Student 01</a>
+            <a href="/pageEditor_ST2.html">Student 02</a>
+            <a href="/pageEditor_ST0.html">Student 03</a>
+            <a href="/pageEditor_student4.html">Student 04</a>
+        </div>
+        </div>
+        </div>
+        <div class="rights">
+            <hr>
+            <h4>Copyright © 2025 unitednation.org , All rights reserved.<br> (Design by group 8||)</h4>
+            <div class="page-editor"> 
+                <a href="/pageEditor_ST1.html"><i class="fas fa-user-edit"></i>Page Editor</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="/volunteer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        const swiper = new Swiper('.js-testimonials-slider', {
+            grabCursor:true,
+            spaceBetween:30,
+            pagination:{
+                el: '.js-testimonials-pagination',
+                clickable:true
+            },
+            breakpoints:{
+                767:{
+                    slidesPerview:2
+                }
+            }
+        });
+    </script>
+
+     
+
+
+     
+</body>
+</html>

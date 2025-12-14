@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.splash{
+    position: fixed;
+    top: 0;
+    left: 0;
+    opacity: 0.6;
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    line-height: 90vh;
+    visibility: visible;
+}
+
+.vid{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+    background-color: rgb(2, 16, 71);
+}
+
+.logo{
+    position: fixed;
+    display: block;
+    margin: auto;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    top: 60%;
+    bottom: 50%;
+    right: 50%;
+    left: 45%;
+}
+
+.content {
+    display: none;  
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+h1.title {
+    font-size: 50px;
+    color: rgb(2, 16, 71);
+}
+
+.mission {
+    font-size: 20px;
+    color:  rgb(2, 16, 71);
+    margin-top: 10px;
+}
+
+.groupmembers {
+    font-size: 12px;
+    font-weight: 400;
+    color: rgb(57, 57, 119);
+    margin-top: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;  
+    font-weight: 500;
+}
+
+ 
+.groupmembers b {
+    font-size: 15px;
+    font-weight: 400;
+    color:  rgb(2, 16, 71);
+    margin-bottom: 2px;  
+}
+
+.groupmembers .b1{
+    position: fixed;
+    top: 66%;
+    right: 51%;
+}
+
+.groupmembers .b2{
+    position: fixed;
+    top: 66%;
+    right: 43%;
+}
+
+.groupmembers .b3{
+    position: fixed;
+    top: 72%;
+    right: 51%;
+}
+
+.groupmembers .b4{
+    position: fixed;
+    top: 72%;
+    right: 43%;
+}
+
+
+
+@media  (max-width:900px) {
+    h1.title {
+        font-size: 30px;
+    }
+    .mission {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+    .groupmembers {
+        font-size: 10px;
+        font-weight: 400;
+        color: rgb(57, 57, 119);
+        margin-top: 10px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;  
+        font-weight: 500;
+    }
+}

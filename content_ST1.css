@@ -1,0 +1,247 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #e0f7fa; /* Light blue background */
+    color: #03396c; /* Dark blue text */
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    background-color: #f6f7f4;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: fixed; /* Makes the navbar fixed */
+    top: 10px; /* Positions the navbar at the top of the page */
+    left: 10px; /* Ensures it aligns to the left edge */
+    width: 98%; /* Ensures the navbar spans the entire width */
+    z-index: 900; /
+    
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li{
+    margin: 0;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 10px 15px;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.nav-links a:hover{
+    background-color: #5aacf8;
+    border-radius: 5px;
+}
+
+.navbar img{
+    width: 65px;
+    height: 60px;
+    border-radius: 50%;
+    position: relative;
+    left: -350px;
+}
+.topic {
+    position: relative;
+    top: 68px;
+    text-align: center;
+    padding: 20px;
+    background-color: #06649b; /* Deep blue */
+    color: white;
+    margin-bottom: 20px;
+}
+
+.topic h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-style: italic;
+}
+.topic p{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(1, 23, 51);
+    font-size: 20px;
+    font-weight: 500;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+.sub-topics {
+    width: 80%;
+    margin: auto;
+    padding: 70px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #01579b; /* Medium blue */
+    border-bottom: 2px solid #039be5;
+    padding-bottom: 5px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 16px;
+    color: #03396c;
+}
+
+li {
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+img {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+}
+#myBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    background-color: #020c11;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+}
+
+#myBtn:hover {
+    background-color: #01579b;
+}
+/* Footer */
+footer {
+    margin-top: 50px;
+    background-color: #092958;
+    color: white;
+    padding: 20px;
+}
+
+.rights {
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 90px;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+.logo span {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.social-media {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-media i {
+    width: 20px;
+    border-radius: 5px;
+}
+
+/* Align the links horizontally while keeping inner links vertical */
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.links,
+.links02,
+.links03,
+.links04 {
+    display: flex;
+    flex-direction: column; /* Ensures links inside stay vertical */
+    text-align: left;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.links h3,
+.links02 h3,
+.links03 h2,
+.links04 h2 {
+    margin-bottom: 10px;
+}
+
+.links a,
+.links02 a,
+.links03 a,
+.links04 a {
+    color: white;
+    text-decoration: none;
+}
+
+.links a:hover,
+.links02 a:hover,
+.links03 a:hover,
+.links04 a:hover {
+    text-decoration: underline;
+}
+.page-editor {
+    margin-top: 15px;
+}
+
+.page-editor a {
+    color: rgb(13, 221, 253);
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.page-editor a:hover {
+    color: #ffffff; /* Yellow color on hover */
+}
+
+
+
+
+@media (max-width: 768px) {
+    .sub-topics {
+        width: 95%;
+    }
+
+    img {
+        width: 100%;
+    }
+}

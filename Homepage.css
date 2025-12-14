@@ -1,0 +1,408 @@
+*{
+    font-family: Century;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background: url(/images/back11.jpg) no-repeat center fixed;
+    background-size: cover;
+
+
+}
+.navbar{
+    background-color: #000000;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: fixed; /* Makes the navbar fixed */
+    top: 10px; /* Positions the navbar at the top of the page */
+    left: 10px; /* Ensures it aligns to the left edge */
+    width: 98%; /* Ensures the navbar spans the entire width */
+    z-index: 900; /    
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li{
+    margin: 0;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 10px 15px;
+    font-weight: bold;
+    transition: all 0.3s ease; /* Smooth movement animation */
+
+    
+}
+
+/* Hover Effect for Movement */
+.nav-links a:hover{
+    box-shadow: 0 2px #6de2eb; /* Changes shadow to create a "pressed" effect */
+    background: linear-gradient(to bottom, #5dcce7, #c0e3f7); /* Slightly lighter gradient */
+}
+
+/* Active State for Click */
+.nav-links a.active {
+    background-color: #5aacf8;
+    border-radius: 5px;
+    color: #000000;
+    box-shadow: 0 0 #88aadd; /* Removes the shadow to simulate press */
+    transform: translateY(-3px) rotateX(5deg); /* Moves upward and tilts slightly */
+}
+
+.navbar img{
+    width: 65px;
+    height: 60px;
+    border-radius: 50%;
+} 
+
+.main-image{
+    background-image:url(/images/back10.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    height: 900px;
+    margin-top: 95px;
+}
+.main-text h1{
+    font-weight: bold;
+    text-align: center;
+    font-size: xx-large;
+    padding-top: 200px;
+    font-size: 95px;
+    color: #ffffff;
+}
+.main-text p{
+    text-align: justify; /* Justifies the text */
+    margin: 50px; /* Optional: Adds space around the paragraph */
+    font-size: 20px; /* Optional: Adjusts font size */
+    line-height: 1.6; /* Optional: Adds better spacing between lines */
+    color: #ffffff;
+}
+.choice {
+    display: flex; /* Enables Flexbox */
+    justify-content: center; /* Centers buttons horizontally */
+    text-align: center; /* Centers buttons vertically */
+    transition: transform 0.3s, box-shadow 0.3s;
+
+
+}
+
+.button {
+    padding: 20px 20px; /* Add some spacing inside the button */
+    margin: 20px 60px; /* Spacing between the buttons */
+    background-color: #f0f0f0; /* Green background */
+    color: rgb(0, 0, 0); /* Button text color */
+    border-radius: 50px; /* Rounded corners */
+    cursor: pointer; /* Changes cursor to pointer on hover */
+    transition-duration: 0.4s;
+    width: 200px;
+    border-color: #fff;  
+}
+
+/* Hover Effect for Movement */
+.button:hover {
+    background-color: black;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/*second page*/
+.second-page{
+    display: flex;
+    align-items: center; /* Align text & image vertically */
+    justify-content: space-between; /* Spread items evenly */
+    gap: 50px; /* Space between text and image */
+    padding: 50px;
+    background-color: #77d8f0; /* White background */
+    max-width: 90%;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 95%;
+}
+
+.second-text{
+    flex: 1; /* Allows text to take available space */
+    max-width: 50%;
+    
+}
+.second-text h2{
+    font-size: 35px;
+    color: #333;
+    text-align: center;
+    
+}
+.second-text p{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    text-align: left;
+    justify-content: center;
+}
+.second-image{
+    flex: 1; /* Allows image to take available space */
+    display: flex;
+    justify-content:center; /* Aligns the image to the right */
+    align-items:first center; 
+    max-width: 50%;
+    top: 20px;
+}
+.second-image img{
+    width: 60%; /* Ensures full width */
+    height: auto; /* Maintains aspect ratio */
+    object-fit: contain;
+    border-radius: 50px; /* Optional: Rounded corners */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+
+    
+}
+.second-page:hover{
+    transform: scale(1.05);
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.2);
+    
+}
+/*thrid page*/
+.third-page{
+    display: flex;
+    align-items: center; /* Align text & image vertically */
+    justify-content: space-between; /* Spread items evenly */
+    gap: 50px; /* Space between text and image */
+    padding: 50px;
+    background-color: #1a3794; /* White background */
+    max-width: 90%;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 95%;
+}
+
+.third-text{
+    flex: 1; /* Allows text to take available space */
+    max-width: 50%;
+    
+}
+.third-text h2{
+    font-size: 35px;
+    color: #ffffff;
+    text-align: center;
+    
+}
+.third-text p{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #ffffff;
+    text-align: left;
+    justify-content: center;
+}
+.third-image{
+    flex: 1; /* Allows image to take available space */
+    display: flex;
+    justify-content:center; /* Aligns the image to the right */
+    align-items:first center; 
+    max-width: 50%;
+    top: 20px;
+}
+.third-image img{
+    width: 60%; /* Ensures full width */
+    height: auto; /* Maintains aspect ratio */
+    object-fit: contain;
+    border-radius: 50px; /* Optional: Rounded corners */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+
+    
+}
+.third-page:hover{
+    transform: scale(1.05);
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.2);
+    
+}
+
+/*tiles*/
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1700px;
+    margin-left: 150px;
+    margin-top: 70px;
+}
+
+.tile {
+    padding: 10px;
+    text-align: center;
+    border-radius: 50px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 300px;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    color: white; /* Ensure text is visible */
+}
+.tile a{
+    width: 300px;
+    height: 400px;
+    display: block;
+    text-decoration: none;
+    color: black;
+    
+    
+}
+.tile h2{
+    margin-top: 200px;
+    font-weight: bolder;
+    border: 3px solid black;
+    background-color: #fff;
+    opacity: 0.7;
+    border-radius: 20px
+    
+}
+
+/* Assign different background images */
+.tile:nth-child(1) {
+    background-image: url(/images/content1.jpg);
+}
+
+.tile:nth-child(2) {
+    background-image: url(/images/content2.jpg);
+}
+
+.tile:nth-child(3) {
+    background-image: url(/images/content3.jpg);
+}
+
+.tile:nth-child(4) {
+    background-image: url(/images/content4.jpg);
+}
+
+.tile:hover {
+    transform: scale(1.05);
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    background-color: #092958;
+    color: white;
+    padding: 20px;
+}
+
+.rights {
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 90px;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+.logo span {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.social-media {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-media img {
+    width: 20px;
+    border-radius: 5px;
+}
+
+/* Align the links horizontally while keeping inner links vertical */
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.links,
+.links02,
+.links03,
+.links04 {
+    display: flex;
+    flex-direction: column; /* Ensures links inside stay vertical */
+    text-align: left;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.links h3,
+.links02 h3,
+.links03 h2,
+.links04 h2 {
+    margin-bottom: 10px;
+}
+
+.links a,
+.links02 a,
+.links03 a,
+.links04 a {
+    color: white;
+    text-decoration: none;
+}
+
+.links a:hover,
+.links02 a:hover,
+.links03 a:hover,
+.links04 a:hover {
+    text-decoration: underline;
+}
+
+.top {
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+}
+        
+.top a {
+    padding: 10px 20px; /* Adds padding for button-like feel */
+    background-color: #007bff; /* Button color */
+    color: white; /* Text color */
+    text-decoration: none; /* Removes underline */
+    border-radius: 20px; /* Rounds the corners */
+    font-size: 12px; /* Adjust font size */
+    font-weight: bold; /* Make the text stand out */
+}
+
+.top a:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
